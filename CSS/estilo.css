@@ -1,0 +1,39 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container-fintech{
+    color: white;
+}
+
+.card-principal{
+    background-color: #16243d;
+    border: 1px solid #274b7a;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.categoria-card{
+    background-color: #1d3557;
+}
+
+.campo-input{
+    background-color: #0f172a;
+    border: 1px solid #4b76b4;
+    color: white;
+}
+
+.campo-input:focus{
+    outline: none;
+    border-color: #60a5fa;
+}
+
+.botao-salvar{
+    background-color: #2563eb;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao-salvar:hover{
+    background-color: #1d4ed8;
+}
